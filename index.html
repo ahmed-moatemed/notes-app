@@ -6,10 +6,39 @@
   <title>Mo3tamed Notes</title>
   <!-- css file -->
   <link rel="stylesheet" href="style.css">
+  <!-- font aweasome link -->
+  <script src="https://kit.fontawesome.com/04c8f4c5f2.js" crossorigin="anonymous"></script>
 </head>
 <body>
   
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-file"></i>
+    </div>
+    <div class="logo-text">
+      <h1>Mo3temed Notes</h1>
+      <p>What's on Your Mind??</p>
+    </div>
+  </header>
 
+  <main>
+    <div class="create-notes">
+      <h3><i class="fa-solid fa-plus"></i> Create Notes</h3>
+      <input type="text" class="title-note" placeholder="Note Title">
+      <input type="text" class="content-note" placeholder="Note Content">
+      <button class="add-note">
+        <i class="fa-solid fa-plus"></i> Add Note
+      </button>
+    </div>
+
+    <div class="list-notes">
+      <div class="note">
+        <h3 class="note-title"></h3>
+        <p class="note-date"></p>
+        <p class="note-content"></p>
+      </div>
+    </div>
+  </main>
 
   <!-- js file -->
   <script src="main.js"></script>
