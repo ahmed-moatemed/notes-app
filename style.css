@@ -50,3 +50,74 @@ header .logo-text p{
   color: var(--text-muted);
   font-size: 16px;
 }
+
+main{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+main .create-notes{
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  gap: 10px;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 20px;
+}
+
+main .create-notes h3{
+  color: var(--text-main);
+  font-size: 20px;
+}
+
+main .create-notes h3 i{
+  color: var(--primary);
+}
+
+.create-notes .title-note{
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+  border: 2px solid transparent;
+  background-color: var(--background);
+  color: var(--text-main);
+}
+
+.create-notes .title-note:focus{
+  border: 2px solid var(--primary);
+  box-shadow: 0px 0px 2px 2px var(--primary);
+}
+
+.create-notes .content-note{
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+  border: 2px solid transparent;
+  background-color: var(--background);
+  color: var(--text-main);
+  scrollbar-width: 1px;
+}
+
+.create-notes .content-note:focus{
+  border: 2px solid var(--primary);
+  box-shadow: 0px 0px 2px 2px var(--primary);
+}
+
+.create-notes .add-note{
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: var(--primary);
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.create-notes .add-note:hover{
+  background-color: rgba(0, 0, 0, 0.559);
+}
