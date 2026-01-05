@@ -169,7 +169,7 @@ main .list-notes{
   color: var(--danger);
 }
 
-.note p{
+.note p, .note pre{
   color: var(--text-muted);
   margin-bottom: 5px;
 }
