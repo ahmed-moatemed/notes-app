@@ -133,6 +133,12 @@ main .list-notes{
   background-color: var(--card-bg);
   padding: 20px;
   border-radius: 20px;
+  transition: all 0.3s;
+}
+
+.list-notes .note:hover{
+  scale: 1.05;
+  box-shadow: 0px 0px 5px 5px var(--text-muted);
 }
 
 .note .title-and-icon{
@@ -172,4 +178,25 @@ main .list-notes{
 .note p, .note pre{
   color: var(--text-muted);
   margin-bottom: 5px;
+}
+
+footer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--card-bg);
+  margin-top: 10px;
+  width: 100%;
+  padding: 20px;
+  color: var(--text-main);
+}
+
+@media (max-width: 600px) {
+  main .list-notes{
+    grid-template-columns: 1fr;
+  }
+
+  header{
+    padding: 25px;
+  }
 }
