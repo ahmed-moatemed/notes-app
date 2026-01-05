@@ -121,3 +121,55 @@ main .create-notes h3 i{
 .create-notes .add-note:hover{
   background-color: rgba(0, 0, 0, 0.559);
 }
+
+main .list-notes{
+  width: 90%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.list-notes .note{
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.note .title-and-icon{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.note .title-and-icon .title h3{
+  color: var(--text-main);
+  font-size: 18px;
+}
+
+.note .title-and-icon .icon{
+  display: flex;
+  gap: 20px;
+}
+
+.note .title-and-icon .icon .fa-pen{
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.note .title-and-icon .icon .fa-pen:hover{
+  color: var(--text-main);
+}
+
+.note .title-and-icon .icon .fa-trash{
+  cursor: pointer;
+}
+
+.note .title-and-icon .icon .fa-trash:hover{
+  color: var(--danger);
+}
+
+.note p{
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
